@@ -20,4 +20,4 @@ case "$(git remote get-url origin)" in
     *) echo "Origin does not match the current GitHub account." >&2; exit 1;;
 esac
 git push origin HEAD:refs/heads/main "refs/tags/$tag"
-gh release create "$tag" dist/agent-dashboard-v0.1.0.zip dist/agent-dashboard.html dist/dashboard-hooks-v0.1.0.zip dist/SHA256SUMS --verify-tag --repo "$repo" --title "Agent Dashboard v0.1.0" --notes-file docs/RELEASE-v0.1.0.md
+gh release create "$tag" --verify-tag --repo "$repo" --title "Agent Dashboard v0.1.0" --notes-file docs/RELEASE-v0.1.0.md

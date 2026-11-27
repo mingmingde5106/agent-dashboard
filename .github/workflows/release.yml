@@ -1,0 +1,36 @@
+name: Package release
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    if: github.ref_type == 'tag' && github.ref_name == 'v0.1.0'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: scripts/check.sh
+      - run: python3 tests/http_smoke.py
+      - run: python3 scripts/package.py
+      - name: Verify and attach release downloads
+        working-directory: dist
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          sha256sum --check SHA256SUMS
+          gh release upload "$RELEASE_TAG" agent-dashboard-v0.1.0.zip agent-dashboard.html dashboard-hooks-v0.1.0.zip SHA256SUMS --repo "$GITHUB_REPOSITORY"

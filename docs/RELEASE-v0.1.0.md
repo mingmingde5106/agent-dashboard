@@ -1,6 +1,6 @@
 # Agent Dashboard v0.1.0
 
-First local-first release candidate. Open agent-dashboard.html for the offline edition or run the included Python service for Codex discovery.
+First local-first release. Open agent-dashboard.html for the offline edition or run the included Python service for Codex discovery.
 
 - Follow and organize projects, associate multiple sessions and resume through original links.
 - See daily interaction totals, distinct active days and last interaction across 7/30 local days.
