@@ -1,6 +1,6 @@
 # Agent Dashboard · Agent 工作看板
 
-[English](README.md) · MIT 开源 · 本地优先
+[English](README.md) · [下载 v0.1.0](https://github.com/mingmingde5106/agent-dashboard/releases/tag/v0.1.0) · MIT 开源 · 本地优先
 
 把同一项目下的 Codex、ChatGPT、Work、Dot 会话放在一起。打开看板就能看到哪些任务等你处理、近 7 天或 30 天在哪些项目上交互最多，并跳回原始会话。
 

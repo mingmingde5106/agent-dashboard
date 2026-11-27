@@ -1,6 +1,6 @@
 # Agent Dashboard
 
-[简体中文](README.zh-CN.md) · MIT · Local-first
+[简体中文](README.zh-CN.md) · [Download v0.1.0](https://github.com/mingmingde5106/agent-dashboard/releases/tag/v0.1.0) · MIT · Local-first
 
 Follow the projects you care about across AI tools. See which conversations need a reply or approval, how often you interacted with a project, and where to resume work.
 

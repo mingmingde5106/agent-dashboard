@@ -6,7 +6,7 @@
 | 2 · Product and architecture | Designed | DESIGN.md specifies discovery, association, counting, reliability and persistence. |
 | 3 · MVP | Implemented | Offline board, loopback read-only feed, SQLite, snapshot adapter and local hook package. |
 | 4 · Regression loop | Local checks passed | Python and Node suites; Chromium UI journeys on the offline build. Bounded opt-in Codex repair/retest driver. |
-| 5 · Distribution | Public repository online | Source and synthetic assets on GitHub. Tag publication builds and attaches the downloads. |
+| 5 · Distribution | v0.1.0 released | Public source, tagged version and four downloadable assets verified. |
 
 ## Verification notes
 
@@ -22,3 +22,5 @@
 The [public repository](https://github.com/mingmingde5106/agent-dashboard) is online. All 49 initial file paths, blob contents and executable bits matched the locally audited source tree. The [first hosted run](https://github.com/mingmingde5106/agent-dashboard/actions/runs/46034161353) passed all three jobs. Source-control integration used the GitHub repository API because shell DNS was unavailable.
 
 Publishing v0.1.0 through GitHub Releases starts the package workflow on its tag. It runs regression tests, starts the local HTTP service for a smoke test, audits tracked files, builds the two ZIPs and the offline HTML, verifies SHA-256, and uploads all four assets to that release. The community kit and local hook plugin are included; official directory listing remains pending.
+
+The [published v0.1.0 release](https://github.com/mingmingde5106/agent-dashboard/releases/tag/v0.1.0) points at commit `bf0e1f0`. The [release-commit checks](https://github.com/mingmingde5106/agent-dashboard/actions/runs/46036700299) and [package job](https://github.com/mingmingde5106/agent-dashboard/actions/runs/46036986330) succeeded. GitHub reports the full bundle, standalone HTML, hook ZIP and SHA256SUMS as uploaded.
