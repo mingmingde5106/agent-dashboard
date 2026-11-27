@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+dist/
+node_modules/
+*.db
+*.sqlite*
+.env*
+*.log
+playwright-report/
+test-results/

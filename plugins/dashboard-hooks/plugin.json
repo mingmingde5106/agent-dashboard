@@ -1,0 +1,15 @@
+{
+  "name": "dashboard-hooks",
+  "version": "0.1.0",
+  "description": "Record local activity metadata for Agent Dashboard.",
+  "skills": [
+    "./skills/dashboard"
+  ],
+  "extensions": {
+    "com.openai": {
+      "hooks": [
+        "./hooks/hooks.json"
+      ]
+    }
+  }
+}

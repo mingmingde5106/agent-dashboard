@@ -1,0 +1,15 @@
+{
+  "name": "agent-dashboard",
+  "interface": {
+    "displayName": "Agent Dashboard"
+  },
+  "plugins": [
+    {
+      "name": "dashboard-hooks",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dashboard-hooks"
+      }
+    }
+  ]
+}

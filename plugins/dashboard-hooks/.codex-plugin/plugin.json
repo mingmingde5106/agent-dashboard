@@ -1,0 +1,7 @@
+{
+  "name": "dashboard-hooks",
+  "version": "0.1.0",
+  "description": "Record minimal local activity metadata for Agent Dashboard.",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}
